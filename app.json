@@ -1,0 +1,64 @@
+{
+  "id": "com.gnunn.alarms",
+  "version": "1.0.0",
+  "compatibility": ">=10.0.0",
+  "sdk": 3,
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Alarms"
+  },
+  "description": {
+    "en": "Manage Homey's built-in alarms from the Homey Web App."
+  },
+  "category": [
+    "tools"
+  ],
+  "brandColor": "#D9822B",
+  "tags": {
+    "en": [
+      "alarm",
+      "alarms",
+      "alarm clock",
+      "wake up",
+      "web app"
+    ]
+  },
+  "permissions": [
+    "homey:manager:api"
+  ],
+  "apiScopes": [
+    "homey.alarm"
+  ],
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "gnunn"
+  },
+  "api": {
+    "getAlarms": {
+      "method": "GET",
+      "path": "/alarms"
+    },
+    "createAlarm": {
+      "method": "POST",
+      "path": "/alarms"
+    },
+    "updateAlarm": {
+      "method": "PUT",
+      "path": "/alarms/:id"
+    },
+    "deleteAlarm": {
+      "method": "DELETE",
+      "path": "/alarms/:id"
+    },
+    "getDiagnostics": {
+      "method": "GET",
+      "path": "/diagnostics"
+    }
+  }
+}

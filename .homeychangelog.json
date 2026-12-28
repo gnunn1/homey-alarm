@@ -1,0 +1,5 @@
+{
+  "1.0.0": {
+    "en": "Initial release. Manage Homey's built-in alarms from the Homey Web App: create, edit, rename, enable, disable and delete alarms, set the time and the days they repeat, and see when each one next goes off."
+  }
+}

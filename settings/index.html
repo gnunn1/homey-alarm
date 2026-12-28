@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- The '/homey.js' script must be included in a settings view to work -->
+    <script
+      type="text/javascript"
+      src="/homey.js"
+      data-origin="settings"
+    ></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <header class="homey-header">
+      <h1 class="homey-title" data-i18n="settings.title"></h1>
+      <p class="homey-subtitle" data-i18n="settings.subtitle"></p>
+    </header>
+
+    <main>
+      <p
+        id="loading-state"
+        class="state-message"
+        data-i18n="settings.loading"
+      ></p>
+
+      <p id="error-state" class="state-message state-message--error hidden"></p>
+
+      <p
+        id="empty-state"
+        class="state-message hidden"
+        data-i18n="settings.empty"
+      ></p>
+
+      <ul id="alarm-list" class="alarm-list"></ul>
+
+      <div class="list-actions">
+        <button
+          id="add-alarm"
+          class="homey-button-primary-full"
+          data-i18n="settings.addAlarm"
+        ></button>
+      </div>
+
+      <details class="diagnostics">
+        <summary data-i18n="settings.diagnostics.summary"></summary>
+        <p class="diagnostics__hint" data-i18n="settings.diagnostics.hint"></p>
+        <pre id="diagnostics-output"></pre>
+      </details>
+    </main>
+
+    <!-- Alarm editor, shown as a modal dialog -->
+    <div id="editor-backdrop" class="backdrop hidden">
+      <section
+        class="editor"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="editor-title"
+      >
+        <h2 id="editor-title" class="editor__title"></h2>
+
+        <p id="editor-error" class="editor__error hidden"></p>
+
+        <label
+          class="editor__label hy-nostyle"
+          for="alarm-time"
+          data-i18n="settings.time"
+        ></label>
+        <input
+          type="text"
+          id="alarm-time"
+          class="editor__time hy-nostyle"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          maxlength="12"
+          aria-describedby="time-hint"
+        />
+        <p class="editor__hint" id="time-hint"></p>
+
+        <div class="editor__group">
+          <label
+            class="editor__label hy-nostyle"
+            for="alarm-name"
+            data-i18n="settings.name"
+          ></label>
+          <input
+            type="text"
+            id="alarm-name"
+            class="editor__input hy-nostyle"
+            maxlength="100"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="editor__group">
+          <span class="editor__label" id="repeat-label" data-i18n="settings.repeat"></span>
+          <div
+            class="day-chips"
+            id="day-chips"
+            role="group"
+            aria-labelledby="repeat-label"
+          ></div>
+          <div class="presets" id="presets"></div>
+          <p class="repeat-summary" id="repeat-summary"></p>
+        </div>
+
+        <div class="editor__actions">
+          <button
+            id="save-alarm"
+            class="homey-button-primary-full"
+            data-i18n="settings.save"
+          ></button>
+          <button
+            id="delete-alarm"
+            class="homey-button-danger-full hidden"
+            data-i18n="settings.delete"
+          ></button>
+          <button
+            id="cancel-editor"
+            class="homey-button-transparent-full"
+            data-i18n="settings.cancel"
+          ></button>
+        </div>
+      </section>
+    </div>
+
+    <script type="text/javascript" src="./time-format.js"></script>
+    <script type="text/javascript" src="./alarms.js"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+test/
+*.test.js
+docs/
+README.md

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Alarms</title>
+  <g fill="none" stroke="#000000" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bells -->
+    <path d="M44 56 A40 40 0 0 1 84 26" />
+    <path d="M212 56 A40 40 0 0 0 172 26" />
+    <!-- Clock face -->
+    <circle cx="128" cy="146" r="78" />
+    <!-- Hands: 7:00 -->
+    <path d="M128 146 L128 96" />
+    <path d="M128 146 L92 164" />
+    <!-- Feet -->
+    <path d="M70 212 L52 236" />
+    <path d="M186 212 L204 236" />
+  </g>
+  <circle cx="128" cy="146" r="9" fill="#000000" />
+</svg>

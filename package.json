@@ -1,0 +1,14 @@
+{
+  "name": "com.gnunn.alarms",
+  "version": "1.0.0",
+  "main": "app.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "validate": "homey app validate --level publish"
+  },
+  "dependencies": {
+    "homey-api": "^3.21.3"
+  }
+}

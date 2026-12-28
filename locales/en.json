@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "title": "Alarms",
+    "subtitle": "Create, edit and delete Homey's built-in alarms.",
+    "loading": "Loading…",
+    "empty": "No alarms yet. Add one to get started.",
+    "addAlarm": "Add alarm",
+    "newAlarm": "New alarm",
+    "editAlarm": "Edit alarm",
+    "untitled": "Alarm",
+    "time": "Time",
+    "timeHint": "Type a time, for example __example__.",
+    "name": "Name",
+    "repeat": "Repeat",
+    "save": "Save",
+    "saving": "Saving…",
+    "delete": "Delete alarm",
+    "cancel": "Cancel",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "nextOccurrence": "Next: __when__ at __time__",
+    "confirmDelete": "Delete the alarm “__name__”?",
+    "editAlarmAria": "Edit alarm __name__ at __time__",
+    "toggleAria": "Enable or disable alarm __name__",
+    "errors": {
+      "unknown": "Something went wrong.",
+      "invalidTime": "That is not a time Homey understands. Try something like __example__.",
+      "loadFailed": "Could not load alarms: __error__"
+    },
+    "diagnostics": {
+      "summary": "Diagnostics",
+      "hint": "The raw alarm data Homey returns. Useful when reporting a problem."
+    }
+  },
+  "repeat": {
+    "once": "Once",
+    "everyDay": "Every day",
+    "weekdays": "Weekdays",
+    "weekend": "Weekend"
+  }
+}
